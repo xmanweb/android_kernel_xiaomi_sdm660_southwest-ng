@@ -9,10 +9,10 @@ on:
       branch:
         description: '选择要编译的内核分支'
         required: true
-        default: 'main-0.23.0'
+        default: 'main-0.25.1'
         type: choice
         options:
-          - main-0.23.0
+          - main-0.25.1
           - main
       toolchain:
         description: '选择 Clang 工具链 / 编译器'
